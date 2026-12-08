@@ -82,3 +82,15 @@
 ### Special-Use addresses
 
 ![Special-Use addresses table](images/special-use-addresses.png)
+
+### Private IPv4 addresses
+- The IPv4 private addresses are very common in home networks and for the internal networks of moderately sized and large enterprises. They are frequently used in combination with *Network Address Translation(NAT)*, which rewrites IP addresses inside IP datagrams as they enter the internet.
+
+### IPv4-embedded IPv6 Addresses
+
+![IPv4-embedded IPv6 addresses](images/IPv4-embedded-IPv6-address.png)
+
+- Embedding the IPv4 address `198.51.100.16` with the well-known prefix produces the address `64:ff9b::198.51.100.16`.
+
+### Multicast Addresses
+-
