@@ -1,0 +1,3 @@
+- The book I used to learn about all the things which are noted in this folder is TCP/IP Illustrated Vol 1.
+- The images in the notes are also screenshots from that book
+- [Link of the book](https://www.amazon.ca/TCP-IP-Illustrated-1-Protocols/dp/0201633469)
