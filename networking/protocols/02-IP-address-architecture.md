@@ -78,3 +78,7 @@
 - In the internet context, the hierarchical routing idea can be used in a specific way to reduce the number of internet routing entries that would be required otherwise. This is accomplished by a procedure known as *route aggregation*. It works by joining multiple numerically adjacent IP prefixes into a single shorter prefix (called an *aggregate* or *summary*) that cover more address space.
 
 ![Aggregation](images/aggregation.png)
+
+### Special-Use addresses
+
+![Special-Use addresses table](images/special-use-addresses.png)
