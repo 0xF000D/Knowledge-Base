@@ -1,0 +1,2 @@
+- TCP is a protocol. IP is a protocol.
+- A set of related protocols is called protocol suite. For example: TCP/IP is a protocol suite.
